@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vacinação dos Animais Domésticos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🐶🐱 Vacinação dos Animais Domésticos</h1>
+        <p>Cuidar do seu pet é um ato de amor.</p>
+    </header>
+
+    <section class="banner">
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?w=800" alt="Cachorro">
+        <img src="https://images.unsplash.com/photo-1519052537078-e6302a4968d4?w=800" alt="Gato">
+    </section>
+
+    <section>
+        <h2>Por que vacinar?</h2>
+        <p>
+            A vacinação protege cães e gatos contra doenças graves,
+            aumenta a expectativa de vida e ajuda a proteger toda a comunidade.
+        </p>
+    </section>
+
+    <section>
+        <h2>📅 Calendário Básico de Vacinação</h2>
+
+        <table>
+            <tr>
+                <th>Idade</th>
+                <th>Vacina</th>
+            </tr>
+
+            <tr>
+                <td>45 dias</td>
+                <td>1ª dose V8/V10</td>
+            </tr>
+
+            <tr>
+                <td>60 dias</td>
+                <td>2ª dose V8/V10</td>
+            </tr>
+
+            <tr>
+                <td>90 dias</td>
+                <td>3ª dose + Antirrábica</td>
+            </tr>
+
+            <tr>
+                <td>Anualmente</td>
+                <td>Reforço</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>📊 Estatísticas</h2>
+
+        <div class="estatisticas">
+
+            <div class="numero">
+                <h3>95%</h3>
+                <p>Proteção contra várias doenças</p>
+            </div>
+
+            <div class="numero">
+                <h3>+10 anos</h3>
+                <p>Maior expectativa de vida</p>
+            </div>
+
+            <div class="numero">
+                <h3>100%</h3>
+                <p>Prevenção da raiva com vacinação adequada</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>📝 Cadastro do Pet</h2>
+
+        <form id="formPet">
+
+            <input type="text" id="nome" placeholder="Nome do Pet" required>
+
+            <input type="number" id="idade" placeholder="Idade">
+
+            <select id="tipo">
+                <option>Cachorro</option>
+                <option>Gato</option>
+            </select>
+
+            <button type="submit">Cadastrar</button>
+
+        </form>
+
+        <p id="mensagem"></p>
+    </section>
+
+    <section>
+        <h2>🎮 Quiz</h2>
+
+        <p>Qual vacina protege contra a raiva?</p>
+
+        <button onclick="respostaQuiz(false)">V10</button>
+        <button onclick="respostaQuiz(true)">Antirrábica</button>
+        <button onclick="respostaQuiz(false)">Gripe Canina</button>
+
+        <p id="quizResultado"></p>
+    </section>
+
+    <footer>
+        <p>Projeto Educativo - Animais Domésticos e Vacinação</p>
+        <div class="redes">
+            <a href="https://github.com/matheusalvesdbz20@gmail.com" target="_blank">
+            MEU GITHUB
+            </a>
+
+            <a href="https://www.linkedin.com/in/david-matheus-matheus-a12752293/?skipRedirect=true/" target="_blank">
+                MEU LINKEDIN
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
